@@ -1,0 +1,6 @@
+CLIENTE;12.345.678-5;Ana Perez;ana@correo.cl;+56912345678;Av. Vicente Perez Rosales;120;Llanquihue;Puerto Montt;Frecuente;3
+GUIA;15.678.901-1;Carlos Soto;carlos@llanquihue.cl;+56987654321;Calle Balmaceda;450;Puerto Varas;Puerto Montt;Senderismo;6
+VEHICULO;V-01;Sprinter Turistica;true;AB-CD-12;15
+COLABORADOR;C-01;Hotel Lago Azul;true;Alojamiento;Costanera
+PAQUETE;P-01;Circuito Volcan Osorno;Saltos del Petrohue y Mirador;8;65000
+RESERVA;R-01;12.345.678-5;15.678.901-1;V-01;P-01;2027-01-15;4;Confirmada
